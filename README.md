@@ -1,63 +1,129 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c35">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123c35">
 <title>همراه ایران</title>
 <style>
-:root{--g:#123c35;--g2:#1d6254;--gold:#e7b85c;--bg:#f4f7f5;--line:#e4ebe7}*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial;background:var(--bg);color:#172522;line-height:1.8}button,input,textarea{font:inherit}button{cursor:pointer}.top{background:linear-gradient(130deg,#0d302b,#1d6254);color:white;padding:20px 17px 35px;border-radius:0 0 25px 25px}.nav,.hero,.wrap{max-width:950px;margin:auto}.nav{display:flex;justify-content:space-between;align-items:center}.brand{font-size:20px;font-weight:bold}.nav button{background:#ffffff20;border:1px solid #ffffff50;color:white;border-radius:10px;padding:8px}.hero{margin-top:30px}.hero h1{font-size:clamp(25px,5vw,38px);margin:7px 0}.hero p{color:#d8e8e2}.search{display:flex;background:white;border-radius:13px;padding:5px;max-width:620px}.search input{border:0;outline:0;flex:1;min-width:0;padding:10px}.search button,.primary{background:var(--gold);border:0;border-radius:10px;padding:10px 16px;font-weight:bold}.wrap{padding:0 15px;margin-top:-15px;margin-bottom:85px}.stats,.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stats{grid-template-columns:repeat(3,1fr)}.stat,.card,.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 10px 25px #173c300c}.stat{text-align:center}.stat b{display:block;color:var(--g)}.stat span,.muted{font-size:11px;color:#66736f}section{margin-top:25px}.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.head h2{font-size:19px;margin:0}.feature{display:flex;gap:10px;min-height:110px}.feature button{border:0;background:none;text-align:right;padding:0;width:100%;color:inherit}.ico{width:42px;height:42px;flex:none;background:#e8f4ef;border-radius:13px;display:grid;place-items:center;font-size:22px}.feature h3,.job h3{font-size:14px;margin:0}.feature p,.job p{font-size:11px;color:#66736f;margin:3px 0}.tag{font-size:10px;color:#66736f;background:#f1f5f2;padding:3px 8px;border-radius:15px;display:inline-block;margin-top:5px}.jobs{display:grid;gap:9px}.job{display:flex;justify-content:space-between;align-items:center;gap:10px}.job button,.secondary{background:#e8f4ef;color:var(--g);border:0;border-radius:9px;padding:8px 10px;font-weight:bold}.view{display:none}.view.active{display:block}.field{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;margin:6px 0 12px}.bottom{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;border-top:1px solid var(--line);display:flex;justify-content:center;gap:3px;padding:7px 4px calc(7px + env(safe-area-inset-bottom));z-index:4}.bottom button{border:0;background:none;color:#66736f;border-radius:10px;padding:4px 10px;font-size:10px}.bottom button span{display:block;font-size:19px}.bottom button.active{background:#e8f4ef;color:var(--g)}.modal-bg{display:none;position:fixed;inset:0;background:#0b211dcc;z-index:9;align-items:flex-end;justify-content:center;padding:10px}.modal-bg.show{display:flex}.modal{background:white;border-radius:18px;padding:17px;width:min(100%,550px);max-height:85vh;overflow:auto}.mhead{display:flex;justify-content:space-between;align-items:center}.close{border:0;border-radius:8px;padding:6px 10px}.chatbox{height:250px;overflow:auto;background:#f4f7f5;border-radius:12px;padding:10px;margin:12px 0}.bubble{padding:9px 11px;border-radius:12px;margin:7px 0;font-size:12px;max-width:90%}.bot{background:#e1f0e8;margin-left:auto}.user{background:#dce8f8;margin-right:auto}.notice{background:#fff7e6;border:1px solid #f1dfb8;border-radius:10px;padding:10px;font-size:11px;color:#6b5425}.empty{text-align:center;padding:22px;color:#66736f}footer{text-align:center;color:#66736f;font-size:11px;padding:25px}@media(min-width:650px){.grid{grid-template-columns:repeat(3,1fr)}}
-</style></head>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f1f6f2;color:#173b31}
+header{background:#123c35;color:#fff;padding:34px 22px 38px;border-radius:0 0 28px 28px}
+header h1{font-size:30px;margin:0 0 12px}
+header p{font-size:16px;margin:0;color:#e0eee7}
+main{max-width:760px;margin:auto;padding:20px 16px 40px}
+.welcome,.panel{background:#fff;border-radius:22px;padding:24px;margin-bottom:18px;box-shadow:0 5px 22px #18352f0d}
+.welcome h2{font-size:25px;margin:10px 0 24px}
+.welcome p{font-size:17px;line-height:2;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.tile{border:0;border-radius:19px;background:#dfede6;color:#173b31;min-height:100px;padding:16px 9px;font-size:17px;font-family:inherit;cursor:pointer}
+.tile:active{background:#c9e2d5}
+.tile span{display:block;font-size:25px;margin-bottom:7px}
+button.primary{background:#176b50;color:#fff;border:0;border-radius:12px;padding:14px 18px;font:inherit;cursor:pointer}
+button.back{background:#e2eee8;color:#123c35;border:0;border-radius:12px;padding:12px 18px;font:inherit;cursor:pointer;margin-top:12px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ccd8d1;border-radius:11px;font:inherit;background:#fff;color:#173b31}
+textarea{min-height:105px;resize:vertical}
+.hidden{display:none!important}
+.muted{color:#718078;font-size:13px;line-height:1.9}
+.panel h2{margin-top:0}
+.item{padding:12px 0;border-bottom:1px solid #e8eee9;line-height:1.8}
+.item:last-child{border-bottom:0}
+.notice{background:#fff7e4;color:#735b21;border-radius:12px;padding:12px;font-size:13px;line-height:1.9}
+footer{text-align:center;color:#718078;font-size:12px;padding:20px}
+@media(min-width:650px){main{padding-top:28px}.grid{gap:16px}.tile{min-height:112px;font-size:18px}}
+</style>
+</head>
 <body>
-<header class="top"><div class="nav"><div class="brand">🇮🇷 همراه ایران</div><button onclick="show('profile')">👤 حساب من</button></div><div class="hero"><small style="color:#f3d18c">همراه هوشمند زندگی شما</small><h1>برای پیشرفت، یک همراه همیشه کنارته</h1><p>کار پیدا کن، مهارت یاد بگیر و خدمات موردنیازت رو پیدا کن.</p><div class="search"><input id="search" placeholder="دنبال چه چیزی هستی؟" onkeydown="if(event.key==='Enter')searchJobs()"><button onclick="searchJobs()">جست‌وجو</button></div></div></header>
-<main class="wrap">
-<div class="stats"><div class="stat"><b>همه‌چیز یک‌جا</b><span>خدمات کاربردی</span></div><div class="stat"><b>۲۴ ساعته</b><span>دسترسی آسان</span></div><div class="stat"><b>فارسی</b><span>ساده و روان</span></div></div>
-<div id="home" class="view active">
-<section><div class="head"><h2>دسترسی سریع</h2><small class="muted">انتخاب کن و شروع کن</small></div><div class="grid">
-<div class="card feature"><button onclick="ai()"><div class="ico">🤖</div><h3>دستیار هوشمند</h3><p>راهنمایی، ایده و نوشتن متن</p><span class="tag">شروع گفتگو</span></button></div>
-<div class="card feature"><button onclick="show('jobs')"><div class="ico">💼</div><h3>کار و درآمد</h3><p>فرصت‌های شغلی و دورکاری</p><span class="tag">مشاهده فرصت‌ها</span></button></div>
-<div class="card feature"><button onclick="show('learn')"><div class="ico">🎓</div><h3>آموزش و یادگیری</h3><p>مهارت‌های کاربردی</p><span class="tag">مسیر یادگیری</span></button></div>
-<div class="card feature"><button onclick="show('services')"><div class="ico">🧰</div><h3>خدمات روزمره</h3><p>ابزارها و راهنماها</p><span class="tag">دیدن خدمات</span></button></div>
-<div class="card feature"><button onclick="modal('post')"><div class="ico">📣</div><h3>ثبت آگهی</h3><p>معرفی مهارت یا خدمات</p><span class="tag">ثبت آگهی</span></button></div>
-<div class="card feature"><button onclick="show('saved')"><div class="ico">⭐</div><h3>علاقه‌مندی‌ها</h3><p>موارد ذخیره‌شده</p><span class="tag">موارد من</span></button></div>
-</div></section><section><div class="head"><h2>فرصت‌های منتخب</h2><button class="secondary" onclick="show('jobs')">همه فرصت‌ها</button></div><div id="homeJobs" class="jobs"></div></section>
-<div class="notice">این نسخه روی GitHub Pages اجرا می‌شود. موارد ذخیره‌شده در همین مرورگر می‌مانند. برای هوش مصنوعی واقعی، حساب آنلاین و آگهی عمومی باید سرور و پایگاه داده متصل شود.</div>
-</div>
-<div id="jobs" class="view"><section><div class="head"><h2>کار و درآمد</h2></div><input id="filter" class="field" placeholder="جست‌وجوی شغل..." oninput="renderJobs()"><div id="allJobs" class="jobs"></div></section><div class="panel"><h3>فرصتی برای معرفی داری؟</h3><button class="primary" onclick="modal('post')">ثبت آگهی</button></div></div>
-<div id="learn" class="view"><section><div class="head"><h2>آموزش و یادگیری</h2></div><div id="courses" class="grid"></div></section></div>
-<div id="services" class="view"><section><div class="head"><h2>خدمات روزمره</h2></div><div class="grid">
-<div class="card feature"><div class="ico">📝</div><div><h3>نوشتن رزومه</h3><p>آماده‌سازی متن حرفه‌ای</p><button class="secondary" onclick="ai('برای نوشتن رزومه راهنمایی‌ام کن')">شروع</button></div></div>
-<div class="card feature"><div class="ico">💡</div><div><h3>ایده کسب‌وکار</h3><p>ایده متناسب با مهارت‌ها</p><button class="secondary" onclick="ai('برای کسب‌وکار کوچک ایده بده')">شروع</button></div></div>
-<div class="card feature"><div class="ico">🧮</div><div><h3>محاسبه درآمد</h3><p>برآورد درآمد ماهانه</p><button class="secondary" onclick="modal('calc')">محاسبه</button></div></div>
-<div class="card feature"><div class="ico">📅</div><div><h3>برنامه روزانه</h3><p>فهرست کارهای امروز</p><button class="secondary" onclick="modal('todo')">برنامه من</button></div></div>
-</div></section></div>
-<div id="saved" class="view"><section><div class="head"><h2>علاقه‌مندی‌های من</h2></div><div id="savedList" class="jobs"></div></section></div>
-<div id="profile" class="view"><section class="panel"><h2>حساب کاربری</h2><p class="muted">اطلاعات فقط در این دستگاه ذخیره می‌شود.</p><label>نام شما</label><input id="name" class="field" placeholder="نام خود را وارد کنید"><button class="primary" onclick="localStorage.setItem('hi_name',name.value);document.getElementById('profileMsg').textContent='ذخیره شد.'">ذخیره اطلاعات</button><p id="profileMsg" class="muted"></p></section></div>
-<footer>همراه ایران © <span id="year"></span></footer></main>
-<nav class="bottom"><button class="active" data-v="home" onclick="show('home')"><span>⌂</span>خانه</button><button data-v="jobs" onclick="show('jobs')"><span>💼</span>کار</button><button onclick="ai()"><span>🤖</span>هوش مصنوعی</button><button data-v="services" onclick="show('services')"><span>🧰</span>خدمات</button><button data-v="saved" onclick="show('saved')"><span>⭐</span>ذخیره‌ها</button></nav>
-<div class="modal-bg" id="bg" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="mhead"><h3 id="mt">همراه ایران</h3><button class="close" onclick="closeModal()">✕</button></div><div id="mb"></div></div></div>
+<header>
+  <h1>🇮🇷 همراه ایران</h1>
+  <p>همراه زندگی، کار و پیشرفت تو</p>
+</header>
+<main>
+<section id="home">
+  <div class="welcome">
+    <h2>🌱 خوش آمدی</h2>
+    <p>از همین‌جا برای بهتر شدن زندگی و کسب‌وکارت شروع کن.</p>
+  </div>
+  <div class="grid">
+    <button class="tile" onclick="showPage('assistant')"><span>🤖</span>دستیار فارسی</button>
+    <button class="tile" onclick="showPage('money')"><span>💰</span>دخل‌وخرج</button>
+    <button class="tile" onclick="showPage('jobs')"><span>💼</span>کار و مهارت</button>
+    <button class="tile" onclick="showPage('learn')"><span>📚</span>آموزش</button>
+    <button class="tile" onclick="showPage('services')"><span>🛠️</span>خدمات محلی</button>
+    <button class="tile" onclick="showPage('shop')"><span>🛍️</span>خرید و فروش</button>
+    <button class="tile" onclick="showPage('market')"><span>🪙</span>بازار طلا و ارز</button>
+    <button class="tile" onclick="showPage('cars')"><span>🚘</span>ایران‌خودرو</button>
+    <button class="tile" onclick="showPage('news')"><span>📰</span>اخبار ایران</button>
+    <button class="tile" onclick="showPage('weather')"><span>🌤️</span>آب‌وهوا</button>
+    <button class="tile" onclick="showPage('calendar')"><span>📅</span>تقویم شمسی</button>
+    <button class="tile" onclick="showPage('mobile')"><span>📱</span>شارژ و اینترنت</button>
+    <button class="tile" onclick="showPage('movies')"><span>🎬</span>فیلم و سریال</button>
+    <button class="tile" onclick="showPage('games')"><span>🎮</span>بازی آنلاین</button>
+    <button class="tile" onclick="showPage('account')"><span>👤</span>حساب کاربری</button>
+    <button class="tile" onclick="showPage('about')"><span>🇮🇷</span>درباره همراه ایران</button>
+  </div>
+  <p class="muted" style="margin-top:22px">نسخه آغازین همراه ایران ـ اطلاعاتی که در این نسخه ثبت می‌کنید فقط روی همین دستگاه ذخیره می‌شود.</p>
+</section>
+
+<section id="assistant" class="panel hidden">
+<h2>🤖 دستیار فارسی</h2><p>یادداشت یا هدف امروزت را بنویس.</p>
+<textarea id="note" placeholder="امروز می‌خواهم..."></textarea>
+<button class="primary" onclick="saveNote()">ذخیره یادداشت</button><p id="noteStatus" class="muted"></p><button class="back" onclick="showPage('home')">بازگشت</button>
+</section>
+
+<section id="money" class="panel hidden">
+<h2>💰 دخل‌وخرج</h2><input id="amount" type="number" min="1" placeholder="مبلغ به تومان">
+<select id="kind"><option value="درآمد">درآمد</option><option value="هزینه">هزینه</option></select>
+<button class="primary" onclick="saveMoney()">ثبت تراکنش</button><div id="moneyList"></div><button class="back" onclick="showPage('home')">بازگشت</button>
+</section>
+
+<section id="shop" class="panel hidden">
+<h2>🛍️ خرید و فروش</h2><p class="muted">ثبت آگهی آزمایشی روی همین دستگاه</p>
+<input id="adTitle" placeholder="عنوان کالا یا آگهی"><input id="adPrice" type="number" placeholder="قیمت به تومان"><textarea id="adDesc" placeholder="توضیحات کالا"></textarea>
+<button class="primary" onclick="saveAd()">ثبت آگهی</button><div id="adList"></div><button class="back" onclick="showPage('home')">بازگشت</button>
+</section>
+
+<section id="market" class="panel hidden"><h2>🪙 بازار طلا و ارز</h2>
+<div class="notice">برای نمایش قیمت لحظه‌ای باید سایت به منبع معتبر قیمت متصل شود. در این نسخه قیمت ساختگی نمایش داده نمی‌شود.</div>
+<div class="item">طلای ۱۸ عیار — آماده اتصال به منبع قیمت</div><div class="item">سکه و مثقال — آماده اتصال به منبع قیمت</div><div class="item">دلار، یورو و پوند — آماده اتصال به منبع قیمت</div><button class="back" onclick="showPage('home')">بازگشت</button></section>
+
+<section id="cars" class="panel hidden"><h2>🚘 ایران‌خودرو</h2><p>اطلاعیه‌ها، محصولات و شرایط فروش ایران‌خودرو.</p><div class="notice">برای اطلاعات رسمی و ثبت‌نام، به وب‌سایت رسمی مراجعه کنید.</div><p><a href="https://ikco.ir" target="_blank" rel="noopener">ورود به وب‌سایت ایران‌خودرو</a></p><button class="back" onclick="showPage('home')">بازگشت</button></section>
+
+<section id="news" class="panel hidden"><h2>📰 اخبار ایران</h2><p>دسته‌بندی اخبار: ایران، جهان، اقتصاد، ورزش و فناوری.</p><div class="notice">برای نمایش خبرهای واقعی و به‌روز باید منبع خبری معتبر متصل شود.</div><button class="back" onclick="showPage('home')">بازگشت</button></section>
+
+<section id="weather" class="panel hidden"><h2>🌤️ آب‌وهوا</h2><input id="city" placeholder="نام شهر، مثلاً تهران"><button class="primary" onclick="weather()">انتخاب شهر</button><p id="weatherResult" class="muted">پیش‌بینی واقعی پس از اتصال سرویس هواشناسی فعال می‌شود.</p><button class="back" onclick="showPage('home')">بازگشت</button></section>
+
+<section id="calendar" class="panel hidden"><h2>📅 تقویم شمسی</h2><p id="today" style="font-size:21px"></p><p class="muted">تاریخ بر اساس تنظیمات دستگاه شما نمایش داده می‌شود.</p><button class="back" onclick="showPage('home')">بازگشت</button></section>
+
+<section id="mobile" class="panel hidden"><h2>📱 خرید شارژ و اینترنت</h2><div class="notice">این فرم نمایشی است و پرداخت یا خرید واقعی انجام نمی‌دهد. برای فعال‌سازی باید به درگاه پرداخت و سرویس اپراتورها متصل شود.</div>
+<input id="phone" inputmode="numeric" placeholder="شماره موبایل 09xxxxxxxxx">
+<select id="operator"><option>همراه اول</option><option>ایرانسل</option><option>رایتل</option></select>
+<select id="package"><option>شارژ ۲۰ هزار تومان</option><option>شارژ ۵۰ هزار تومان</option><option>بسته اینترنت یک‌ماهه</option></select>
+<button class="primary" onclick="mobilePreview()">ادامه</button><p id="mobileResult" class="muted"></p><button class="back" onclick="showPage('home')">بازگشت</button></section>
+
+<section id="movies" class="panel hidden"><h2>🎬 فیلم و سریال</h2><p>معرفی و دسته‌بندی فیلم‌ها و سریال‌های دارای مجوز.</p><div class="notice">برای پخش محتوا باید سرویس پخش و حقوق نشر فراهم شود.</div><button class="back" onclick="showPage('home')">بازگشت</button></section>
+<section id="games" class="panel hidden"><h2>🎮 بازی آنلاین</h2><p>بازی‌های سرگرمی و مسابقه‌ای در نسخه‌های بعدی اضافه می‌شوند.</p><button class="back" onclick="showPage('home')">بازگشت</button></section>
+<section id="jobs" class="panel hidden"><h2>💼 کار و مهارت</h2><p>فرصت‌های شغلی، ساخت رزومه و معرفی مهارت‌ها.</p><button class="back" onclick="showPage('home')">بازگشت</button></section>
+<section id="learn" class="panel hidden"><h2>📚 آموزش</h2><p>آموزش مهارت‌های کاربردی، زبان و کسب‌وکار.</p><button class="back" onclick="showPage('home')">بازگشت</button></section>
+<section id="services" class="panel hidden"><h2>🛠️ خدمات محلی</h2><input placeholder="چه خدمتی می‌خواهید؟"><input placeholder="نام شهر"><button class="primary" onclick="alert('جست‌وجوی خدمات در نسخه نمایشی است.')">جست‌وجو</button><button class="back" onclick="showPage('home')">بازگشت</button></section>
+<section id="account" class="panel hidden"><h2>👤 حساب کاربری</h2><p>ورود و ثبت‌نام واقعی به سرور و سامانه احراز هویت امن نیاز دارد.</p><input placeholder="شماره موبایل یا ایمیل"><button class="primary" onclick="alert('ورود در نسخه نمایشی فعال نیست.')">ادامه</button><button class="back" onclick="showPage('home')">بازگشت</button></section>
+<section id="about" class="panel hidden"><h2>🇮🇷 درباره همراه ایران</h2><p>همراه ایران، پورتالی فارسی برای گردآوری خدمات روزمره، بازار، خریدوفروش، خبر، آموزش و سرگرمی در یک تجربه ساده است.</p><button class="back" onclick="showPage('home')">بازگشت</button></section>
+</main>
+<footer>همراه ایران 🇮🇷 ـ نسخه آغازین قابل توسعه</footer>
+
 <script>
-const jobs=[{id:1,t:"طراح گرافیک دورکار",type:"دورکاری",d:"مناسب افراد مسلط به ابزارهای طراحی؛ نمونه‌کار لازم است."},{id:2,t:"تولیدکننده محتوای فارسی",type:"پروژه‌ای",d:"نگارش متن برای وب‌سایت و شبکه‌های اجتماعی."},{id:3,t:"پشتیبان مشتریان",type:"تمام‌وقت / دورکاری",d:"پاسخ‌گویی به مشتریان و پیگیری درخواست‌ها."},{id:4,t:"برنامه‌نویس وب",type:"پروژه‌ای",d:"طراحی و توسعه صفحات وب واکنش‌گرا."}];
-const courses=[["💻","مبانی طراحی سایت","آشنایی با HTML و CSS"],["📱","بازاریابی دیجیتال","تولید محتوا و بازاریابی آنلاین"],["🧠","کار با هوش مصنوعی","نوشتن درخواست‌های بهتر"],["📊","مهارت‌های مالی","بودجه‌بندی و مدیریت هزینه"],["🗣️","زبان انگلیسی","تمرین واژگان و مکالمه"],["🎨","طراحی گرافیک","اصول طراحی بصری"]];
-let saved=JSON.parse(localStorage.getItem("hi_saved")||"[]");
-function show(v){document.querySelectorAll(".view").forEach(x=>x.classList.remove("active"));document.getElementById(v).classList.add("active");document.querySelectorAll(".bottom button").forEach(x=>x.classList.toggle("active",x.dataset.v===v));if(v==="jobs")renderJobs();if(v==="saved")renderSaved();scrollTo(0,0)}
-function card(j){return `<div class="card job"><div><h3>${j.t}</h3><p>${j.d}</p><span class="tag">${j.type}</span></div><button onclick="toggle(${j.id})">${saved.includes(j.id)?"★ ذخیره‌شده":"☆ ذخیره"}</button></div>`}
-function renderJobs(){let q=(document.getElementById("filter")?.value||"").toLowerCase();let a=jobs.filter(j=>(j.t+j.d).toLowerCase().includes(q));document.getElementById("allJobs").innerHTML=a.length?a.map(card).join(""):'<div class="empty">موردی پیدا نشد.</div>'}
-function renderHome(){document.getElementById("homeJobs").innerHTML=jobs.slice(0,2).map(card).join("")}
-function toggle(id){saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];localStorage.setItem("hi_saved",JSON.stringify(saved));renderJobs();renderHome();renderSaved()}
-function renderSaved(){let a=jobs.filter(j=>saved.includes(j.id));document.getElementById("savedList").innerHTML=a.length?a.map(card).join(""):'<div class="empty">هنوز موردی ذخیره نکرده‌ای.</div>'}
-function searchJobs(){document.getElementById("filter").value=document.getElementById("search").value;show("jobs");renderJobs()}
-document.getElementById("courses").innerHTML=courses.map(c=>`<div class="card feature"><div class="ico">${c[0]}</div><div><h3>${c[1]}</h3><p>${c[2]}</p><button class="secondary" onclick="ai('برای یادگیری ${c[1]} برنامه بده')">برنامه یادگیری</button></div></div>`).join("");
-function modal(type){document.getElementById("bg").classList.add("show");let title=document.getElementById("mt"),body=document.getElementById("mb");
-if(type==="post"){title.textContent="ثبت آگهی آزمایشی";body.innerHTML='<div class="notice">آگهی فقط روی همین دستگاه ذخیره می‌شود و عمومی نیست.</div><label>عنوان</label><input id="pt" class="field" placeholder="عنوان آگهی"><label>توضیحات</label><textarea id="pd" class="field"></textarea><button class="primary" onclick="savePost()">ثبت آگهی</button><p id="pm" class="muted"></p>'}
-if(type==="calc"){title.textContent="محاسبه درآمد";body.innerHTML='<label>درآمد روزانه (تومان)</label><input id="daily" type="number" class="field"><label>روز کاری ماه</label><input id="days" type="number" value="26" class="field"><button class="primary" onclick="document.getElementById(\'result\').textContent=(Number(daily.value)*Number(days.value)).toLocaleString(\'fa-IR\')+\' تومان در ماه\'">محاسبه</button><h3 id="result"></h3>'}
-if(type==="todo"){title.textContent="برنامه امروز";body.innerHTML='<input id="todo" class="field" placeholder="کار امروز"><button class="primary" onclick="addTodo()">افزودن</button><div id="todos"></div>';renderTodos()}
-}
-function closeModal(){document.getElementById("bg").classList.remove("show")}
-function savePost(){let t=pt.value.trim();if(!t){pm.textContent="عنوان را وارد کن.";return}let a=JSON.parse(localStorage.getItem("hi_posts")||"[]");a.push({t,d:pd.value});localStorage.setItem("hi_posts",JSON.stringify(a));pm.textContent="آگهی آزمایشی ذخیره شد."}
-function addTodo(){let a=JSON.parse(localStorage.getItem("hi_todos")||"[]");if(todo.value.trim())a.push({t:todo.value,done:false});localStorage.setItem("hi_todos",JSON.stringify(a));todo.value="";renderTodos()}
-function renderTodos(){let a=JSON.parse(localStorage.getItem("hi_todos")||"[]");document.getElementById("todos").innerHTML=a.map((x,i)=>`<p><label><input type="checkbox" ${x.done?"checked":""} onchange="checkTodo(${i},this.checked)"> ${x.t}</label></p>`).join("")}
-function checkTodo(i,v){let a=JSON.parse(localStorage.getItem("hi_todos")||"[]");a[i].done=v;localStorage.setItem("hi_todos",JSON.stringify(a))}
-function ai(prompt=""){document.getElementById("bg").classList.add("show");document.getElementById("mt").textContent="دستیار هوشمند همراه ایران";document.getElementById("mb").innerHTML='<div class="notice">این نسخه نمایشی است؛ برای پاسخ واقعی هوش مصنوعی باید API امن به سرور متصل شود.</div><div class="chatbox" id="chatbox"><div class="bubble bot">سلام! 👋 برای رزومه، ایده کسب‌وکار یا برنامه یادگیری چه کمکی می‌خواهی؟</div></div><div class="search" style="border:1px solid #e4ebe7"><input id="ci" placeholder="پیامت را بنویس..." onkeydown="if(event.key===\'Enter\')send()"><button onclick="send()">ارسال</button></div>';if(prompt){ci.value=prompt;send()}}
-function send(){let q=ci.value.trim();if(!q)return;let b=document.getElementById("chatbox");b.innerHTML+=`<div class="bubble user">${esc(q)}</div>`;let ans="برای شروع، هدفت را مشخص کن و آن را به چند قدم کوچک تقسیم کن. این پاسخ نمونه است؛ برای پاسخ هوشمند واقعی باید سرویس هوش مصنوعی متصل شود.";if(q.includes("رزومه"))ans="رزومه را با اطلاعات تماس، خلاصه حرفه‌ای، مهارت‌ها، سوابق کاری، تحصیلات و نمونه‌کارها آماده کن.";else if(q.includes("ایده"))ans="چند مسیر کم‌هزینه: تولید محتوا، طراحی، ترجمه یا آموزش مهارتی که بلدی. قبل از هزینه‌کرد تقاضا را بسنج.";else if(q.includes("یادگیری")||q.includes("برنامه"))ans="روزانه ۳۰ دقیقه آموزش و ۲۰ دقیقه تمرین کن؛ هر هفته یک نمونه‌کار کوچک بساز.";b.innerHTML+=`<div class="bubble bot">${ans}</div>`;ci.value="";b.scrollTop=b.scrollHeight}
-function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-renderHome();document.getElementById("year").textContent=new Date().getFullYear();document.getElementById("name").value=localStorage.getItem("hi_name")||"";
-</script></body></html>
+const pages=['home','assistant','money','shop','market','cars','news','weather','calendar','mobile','movies','games','jobs','learn','services','account','about'];
+function showPage(id){pages.forEach(p=>{const el=document.getElementById(p);if(el)el.classList.toggle('hidden',p!==id)});if(id==='money')renderMoney();if(id==='shop')renderAds();window.scrollTo({top:0,behavior:'smooth'})}
+function saveNote(){localStorage.setItem('hamrah-note',document.getElementById('note').value);document.getElementById('noteStatus').textContent='یادداشت روی این دستگاه ذخیره شد.'}
+document.getElementById('note').value=localStorage.getItem('hamrah-note')||'';
+function saveMoney(){const amount=Number(document.getElementById('amount').value);if(!Number.isFinite(amount)||amount<=0){alert('لطفاً مبلغ معتبر وارد کن.');return}const items=JSON.parse(localStorage.getItem('hamrah-money')||'[]');items.push({amount,kind:document.getElementById('kind').value});localStorage.setItem('hamrah-money',JSON.stringify(items));document.getElementById('amount').value='';renderMoney()}
+function renderMoney(){const items=JSON.parse(localStorage.getItem('hamrah-money')||'[]');const income=items.filter(x=>x.kind==='درآمد').reduce((s,x)=>s+x.amount,0);const expense=items.filter(x=>x.kind==='هزینه').reduce((s,x)=>s+x.amount,0);document.getElementById('moneyList').innerHTML='<div class="item">مجموع درآمد: '+income.toLocaleString('fa-IR')+' تومان</div><div class="item">مجموع هزینه: '+expense.toLocaleString('fa-IR')+' تومان</div>'+items.map(x=>'<div class="item">'+x.kind+': '+x.amount.toLocaleString('fa-IR')+' تومان</div>').join('')}
+function saveAd(){const title=document.getElementById('adTitle').value.trim(),price=Number(document.getElementById('adPrice').value),desc=document.getElementById('adDesc').value.trim();if(!title||!price||price<=0){alert('عنوان و قیمت معتبر وارد کنید.');return}const a=JSON.parse(localStorage.getItem('hamrah-ads')||'[]');a.push({title,price,desc});localStorage.setItem('hamrah-ads',JSON.stringify(a));document.getElementById('adTitle').value='';document.getElementById('adPrice').value='';document.getElementById('adDesc').value='';renderAds()}
+function renderAds(){const a=JSON.parse(localStorage.getItem('hamrah-ads')||'[]');document.getElementById('adList').innerHTML='<h3>آگهی‌های ثبت‌شده</h3>'+(a.length?a.map(x=>'<div class="item"><b>'+escapeHTML(x.title)+'</b><br>'+escapeHTML(x.desc)+'<br>'+x.price.toLocaleString('fa-IR')+' تومان</div>').join(''):'<p class="muted">هنوز آگهی ثبت نشده است.</p>')}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function weather(){const city=document.getElementById('city').value.trim();document.getElementById('weatherResult').textContent=city?'شهر انتخاب‌شده: '+city+'؛ پیش‌بینی زنده پس از اتصال سرویس هواشناسی نمایش داده می‌شود.':'لطفاً نام شهر را وارد کن.'}
+function mobilePreview(){const phone=document.getElementById('phone').value.trim();if(!/^09\\d{9}$/.test(phone)){alert('شماره موبایل باید ۱۱ رقم و با 09 شروع شود.');return}document.getElementById('mobileResult').textContent='درخواست نمایشی برای '+phone+' ثبت شد؛ خرید واقعی انجام نشده است.'}
+document.getElementById('today').textContent=new Date().toLocaleDateString('fa-IR',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+</script>
+</body>
+</html>
