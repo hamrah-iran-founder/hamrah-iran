@@ -1,1 +1,155 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c35">
+  <title>همراه ایران</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Tahoma, sans-serif;
+      background: #f3f6f4; color: #18352f;
+    }
+    header {
+      background: #123c35; color: white;
+      padding: 25px 18px; border-radius: 0 0 22px 22px;
+    }
+    header h1 { margin: 0 0 9px; }
+    main { padding: 18px; max-width: 650px; margin: auto; }
+    .welcome, .panel {
+      background: white; padding: 18px;
+      border-radius: 16px; margin-bottom: 15px;
+      box-shadow: 0 3px 14px #18352f12;
+    }
+    .grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    }
+    button {
+      border: 0; border-radius: 13px; padding: 16px;
+      background: #e2eee8; color: #123c35;
+      font: inherit; cursor: pointer; min-height: 65px;
+    }
+    button:active { background: #c9e2d5; }
+    input, textarea {
+      width: 100%; padding: 13px; margin: 8px 0;
+      border: 1px solid #ccd8d1; border-radius: 10px;
+      font: inherit;
+    }
+    .primary { background: #176b50; color: white; }
+    .hidden { display: none; }
+    .muted { color: #64756d; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>همراه ایران 🇮🇷</h1>
+    <div>همراه زندگی، کار و پیشرفت تو</div>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="welcome">
+        <h2>خوش آمدی 🌱</h2>
+        <p>از همین‌جا برای بهتر شدن زندگی و کسب‌وکارت شروع کن.</p>
+      </div>
+      <div class="grid">
+        <button onclick="showPage('assistant')">🤖 دستیار فارسی</button>
+        <button onclick="showPage('money')">💰 دخل‌وخرج</button>
+        <button onclick="showPage('jobs')">💼 کار و مهارت</button>
+        <button onclick="showPage('learn')">📚 آموزش</button>
+        <button onclick="showPage('services')">🛠 خدمات محلی</button>
+        <button onclick="showPage('about')">🇮🇷 درباره همراه ایران</button>
+      </div>
+    </section>
+
+    <section id="assistant" class="panel hidden">
+      <h2>🤖 دستیار فارسی</h2>
+      <p>یادداشت یا هدف امروزت را بنویس.</p>
+      <textarea id="note" placeholder="امروز می‌خواهم..."></textarea>
+      <button class="primary" onclick="saveNote()">ذخیره یادداشت</button>
+      <p id="noteStatus" class="muted"></p>
+      <button onclick="showPage('home')">بازگشت</button>
+    </section>
+
+    <section id="money" class="panel hidden">
+      <h2>💰 دخل‌وخرج</h2>
+      <input id="amount" type="number" placeholder="مبلغ به تومان">
+      <select id="kind">
+        <option value="درآمد">درآمد</option>
+        <option value="هزینه">هزینه</option>
+      </select>
+      <button class="primary" onclick="saveMoney()">ثبت تراکنش</button>
+      <div id="moneyList"></div>
+      <button onclick="showPage('home')">بازگشت</button>
+    </section>
+
+    <section id="jobs" class="panel hidden">
+      <h2>💼 کار و مهارت</h2>
+      <p>اینجا در مراحل بعدی رزومه و فرصت‌های کاری معتبر اضافه می‌شوند.</p>
+      <button onclick="showPage('home')">بازگشت</button>
+    </section>
+
+    <section id="learn" class="panel hidden">
+      <h2>📚 آموزش</h2>
+      <p>بخش آموزش مهارت‌های کاربردی در حال آماده‌سازی است.</p>
+      <button onclick="showPage('home')">بازگشت</button>
+    </section>
+
+    <section id="services" class="panel hidden">
+      <h2>🛠 خدمات محلی</h2>
+      <p>در نسخه‌های بعدی امکان معرفی و جست‌وجوی خدمات اضافه می‌شود.</p>
+      <button onclick="showPage('home')">بازگشت</button>
+    </section>
+
+    <section id="about" class="panel hidden">
+      <h2>درباره همراه ایران</h2>
+      <p>یک پروژه فارسی برای ساده‌تر کردن کار، درآمد، آموزش و زندگی روزمره.</p>
+      <button onclick="showPage('home')">بازگشت</button>
+    </section>
+    <p class="muted">نسخه آغازین همراه ایران ـ اطلاعات مالی این نسخه فقط روی همین دستگاه ذخیره می‌شود.</p>
+  </main>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('main section').forEach(
+        s => s.classList.add('hidden')
+      );
+      document.getElementById(id).classList.remove('hidden');
+      if (id === 'money') renderMoney();
+    }
+
+    function saveNote() {
+      localStorage.setItem('hamrah-note', document.getElementById('note').value);
+      document.getElementById('noteStatus').textContent = 'یادداشت روی این دستگاه ذخیره شد.';
+    }
+
+    document.getElementById('note').value =
+      localStorage.getItem('hamrah-note') || '';
+
+    function saveMoney() {
+      const amount = Number(document.getElementById('amount').value);
+      if (!amount || amount <= 0) {
+        alert('لطفاً مبلغ معتبر وارد کن.');
+        return;
+      }
+      const items = JSON.parse(localStorage.getItem('hamrah-money') || '[]');
+      items.push({
+        amount,
+        kind: document.getElementById('kind').value
+      });
+      localStorage.setItem('hamrah-money', JSON.stringify(items));
+      document.getElementById('amount').value = '';
+      renderMoney();
+    }
+
+    function renderMoney() {
+      const items = JSON.parse(localStorage.getItem('hamrah-money') || '[]');
+      document.getElementById('moneyList').innerHTML =
+        items.map(x => `<p>${x.kind}: ${x.amount.toLocaleString('fa-IR')} تومان</p>`).join('');
+    }
+  </script>
+</body>
+</html>
+
